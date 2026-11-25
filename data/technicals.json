@@ -1,5 +1,5 @@
 {
-  "updated": "25/11/2026, 2:13:14 am",
+  "updated": "26/11/2026, 1:29:32 am",
   "symbols": {
     "NIFTY": {
       "yahooSymbol": "^NSEI",
@@ -10,8 +10,8 @@
       "previousClose": 25800.599609375,
       "change": -450.95,
       "changePercent": -1.75,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:15.663Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:35.531Z",
       "rsi": {
         "value": 66.99,
         "signal": "Neutral"
@@ -31,7 +31,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 24158.17,
+        "value": 24151.72,
         "signal": "Buy"
       },
       "bb": {
@@ -78,8 +78,8 @@
       "previousClose": 64635.19921875,
       "change": -2049.85,
       "changePercent": -3.17,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:15.993Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:35.885Z",
       "rsi": {
         "value": 67.71,
         "signal": "Neutral"
@@ -99,7 +99,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 57202.25,
+        "value": 57200.95,
         "signal": "Buy"
       },
       "bb": {
@@ -146,8 +146,8 @@
       "previousClose": 28871.19921875,
       "change": -717.7,
       "changePercent": -2.49,
-      "candles": 245,
-      "asOf": "2026-11-24T20:43:16.386Z",
+      "candles": 244,
+      "asOf": "2026-11-25T19:59:36.231Z",
       "rsi": {
         "value": 67.05,
         "signal": "Neutral"
@@ -167,7 +167,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 26231.64,
+        "value": 26223.87,
         "signal": "Buy"
       },
       "bb": {
@@ -217,8 +217,8 @@
       "previousClose": 73207.25,
       "change": -961.85,
       "changePercent": -1.31,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:16.841Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:36.723Z",
       "rsi": {
         "value": 56.43,
         "signal": "Neutral"
@@ -238,7 +238,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 70476.97,
+        "value": 70492.07,
         "signal": "Buy"
       },
       "bb": {
@@ -285,8 +285,8 @@
       "previousClose": 83919.7109375,
       "change": -1483.72,
       "changePercent": -1.77,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:17.171Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:37.074Z",
       "rsi": {
         "value": 68.84,
         "signal": "Neutral"
@@ -306,7 +306,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 77804.81,
+        "value": 77777.74,
         "signal": "Buy"
       },
       "bb": {
@@ -359,8 +359,8 @@
       "previousClose": 1208.0999755859375,
       "change": -6.95,
       "changePercent": -0.58,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:17.676Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:37.620Z",
       "rsi": {
         "value": 66.17,
         "signal": "Neutral"
@@ -380,7 +380,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1106.82,
+        "value": 1105.97,
         "signal": "Buy"
       },
       "bb": {
@@ -427,8 +427,8 @@
       "previousClose": 6934.5,
       "change": -66,
       "changePercent": -0.95,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:18.026Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:37.977Z",
       "rsi": {
         "value": 51.31,
         "signal": "Neutral"
@@ -448,7 +448,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 6701.32,
+        "value": 6702.47,
         "signal": "Buy"
       },
       "bb": {
@@ -495,8 +495,8 @@
       "previousClose": 423,
       "change": -7.2,
       "changePercent": -1.7,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:18.352Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:38.397Z",
       "rsi": {
         "value": 62.78,
         "signal": "Neutral"
@@ -516,7 +516,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 375.76,
+        "value": 376.92,
         "signal": "Buy"
       },
       "bb": {
@@ -554,6 +554,74 @@
         "totalIndicators": 10
       }
     },
+    "ACUTAAS": {
+      "yahooSymbol": "ACUTAAS.NS",
+      "lastOpen": 3841,
+      "lastHigh": 3912,
+      "lastLow": 3720.199951171875,
+      "lastClose": 3875,
+      "previousClose": 3833.5,
+      "change": 41.5,
+      "changePercent": 1.08,
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:38.748Z",
+      "rsi": {
+        "value": 57.23,
+        "signal": "Neutral"
+      },
+      "macd": {
+        "value": 138.24,
+        "signal": 159.12,
+        "histogram": -20.88,
+        "trend": "Bearish"
+      },
+      "ema20": {
+        "value": 3805.49,
+        "signal": "Buy"
+      },
+      "ema50": {
+        "value": 3589.02,
+        "signal": "Buy"
+      },
+      "ema200": {
+        "value": 3039.36,
+        "signal": "Buy"
+      },
+      "bb": {
+        "upper": 4166.62,
+        "middle": 3868.28,
+        "lower": 3569.93,
+        "signal": "Neutral"
+      },
+      "adx": {
+        "value": 26.49,
+        "plusDI": 21.38,
+        "minusDI": 20.25,
+        "signal": "Strong Trend"
+      },
+      "stochastic": {
+        "k": 44.77,
+        "d": 54.55,
+        "signal": "Neutral"
+      },
+      "williamsR": {
+        "value": -59.99,
+        "signal": "Neutral"
+      },
+      "superTrend": {
+        "value": 3575.36,
+        "trend": "Bullish",
+        "signal": "Buy"
+      },
+      "overallRating": {
+        "overall": "Neutral",
+        "bullishPct": 50,
+        "bearishPct": 10,
+        "bullishCount": 5,
+        "bearishCount": 1,
+        "totalIndicators": 10
+      }
+    },
     "ADANIENSOL": {
       "yahooSymbol": "ADANIENSOL.NS",
       "lastOpen": 1512.5999755859375,
@@ -563,8 +631,8 @@
       "previousClose": 1491.800048828125,
       "change": -21.8,
       "changePercent": -1.46,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:18.682Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:39.162Z",
       "rsi": {
         "value": 59,
         "signal": "Neutral"
@@ -584,7 +652,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1348.13,
+        "value": 1348.24,
         "signal": "Buy"
       },
       "bb": {
@@ -631,8 +699,8 @@
       "previousClose": 2709,
       "change": -31.1,
       "changePercent": -1.15,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:19.038Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:39.529Z",
       "rsi": {
         "value": 48.38,
         "signal": "Neutral"
@@ -652,7 +720,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2699.34,
+        "value": 2693.67,
         "signal": "Sell"
       },
       "bb": {
@@ -699,8 +767,8 @@
       "previousClose": 1435,
       "change": -44,
       "changePercent": -3.07,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:19.366Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:39.894Z",
       "rsi": {
         "value": 53.63,
         "signal": "Neutral"
@@ -720,7 +788,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1272.07,
+        "value": 1272.26,
         "signal": "Buy"
       },
       "bb": {
@@ -767,8 +835,8 @@
       "previousClose": 1917,
       "change": 2,
       "changePercent": 0.1,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:19.707Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:40.249Z",
       "rsi": {
         "value": 60.27,
         "signal": "Neutral"
@@ -788,7 +856,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1711.34,
+        "value": 1711.16,
         "signal": "Buy"
       },
       "bb": {
@@ -835,8 +903,8 @@
       "previousClose": 211.9499969482422,
       "change": -4.05,
       "changePercent": -1.91,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:20.037Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:40.608Z",
       "rsi": {
         "value": 57.82,
         "signal": "Neutral"
@@ -856,7 +924,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 194.25,
+        "value": 194.36,
         "signal": "Buy"
       },
       "bb": {
@@ -903,8 +971,8 @@
       "previousClose": 5185,
       "change": -118,
       "changePercent": -2.28,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:20.371Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:40.969Z",
       "rsi": {
         "value": 43.09,
         "signal": "Neutral"
@@ -924,7 +992,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 5381.51,
+        "value": 5388.07,
         "signal": "Sell"
       },
       "bb": {
@@ -971,8 +1039,8 @@
       "previousClose": 6740.5,
       "change": 109.5,
       "changePercent": 1.62,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:20.704Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:41.319Z",
       "rsi": {
         "value": 58.51,
         "signal": "Neutral"
@@ -992,7 +1060,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 7034.49,
+        "value": 7042.56,
         "signal": "Sell"
       },
       "bb": {
@@ -1039,8 +1107,8 @@
       "previousClose": 400,
       "change": -8.05,
       "changePercent": -2.01,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:21.050Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:41.681Z",
       "rsi": {
         "value": 58.06,
         "signal": "Neutral"
@@ -1060,7 +1128,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 425.36,
+        "value": 425.47,
         "signal": "Sell"
       },
       "bb": {
@@ -1107,8 +1175,8 @@
       "previousClose": 2375.800048828125,
       "change": -19.9,
       "changePercent": -0.84,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:21.382Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:42.082Z",
       "rsi": {
         "value": 63.79,
         "signal": "Neutral"
@@ -1128,7 +1196,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1985.4,
+        "value": 1986.43,
         "signal": "Buy"
       },
       "bb": {
@@ -1175,8 +1243,8 @@
       "previousClose": 348.29998779296875,
       "change": -11.3,
       "changePercent": -3.24,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:21.718Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:42.446Z",
       "rsi": {
         "value": 58.63,
         "signal": "Neutral"
@@ -1196,7 +1264,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 298.94,
+        "value": 299.01,
         "signal": "Buy"
       },
       "bb": {
@@ -1234,6 +1302,74 @@
         "totalIndicators": 10
       }
     },
+    "APARINDS": {
+      "yahooSymbol": "APARINDS.NS",
+      "lastOpen": 14300,
+      "lastHigh": 14475,
+      "lastLow": 14135,
+      "lastClose": 14184,
+      "previousClose": 14339,
+      "change": -155,
+      "changePercent": -1.08,
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:42.810Z",
+      "rsi": {
+        "value": 38.5,
+        "signal": "Neutral"
+      },
+      "macd": {
+        "value": -588.12,
+        "signal": -605.93,
+        "histogram": 17.8,
+        "trend": "Bullish"
+      },
+      "ema20": {
+        "value": 14891.37,
+        "signal": "Sell"
+      },
+      "ema50": {
+        "value": 15672.8,
+        "signal": "Sell"
+      },
+      "ema200": {
+        "value": 14160.55,
+        "signal": "Buy"
+      },
+      "bb": {
+        "upper": 16198.05,
+        "middle": 14861.85,
+        "lower": 13525.65,
+        "signal": "Neutral"
+      },
+      "adx": {
+        "value": 32.92,
+        "plusDI": 13.5,
+        "minusDI": 26.11,
+        "signal": "Strong Trend"
+      },
+      "stochastic": {
+        "k": 22.34,
+        "d": 19.81,
+        "signal": "Neutral"
+      },
+      "williamsR": {
+        "value": -83.3,
+        "signal": "Oversold"
+      },
+      "superTrend": {
+        "value": 15907.3,
+        "trend": "Bearish",
+        "signal": "Sell"
+      },
+      "overallRating": {
+        "overall": "Neutral",
+        "bullishPct": 30,
+        "bearishPct": 40,
+        "bullishCount": 3,
+        "bearishCount": 4,
+        "totalIndicators": 10
+      }
+    },
     "APLAPOLLO": {
       "yahooSymbol": "APLAPOLLO.NS",
       "lastOpen": 1955,
@@ -1243,8 +1379,8 @@
       "previousClose": 2121.60009765625,
       "change": -451.6,
       "changePercent": -21.29,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:22.125Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:43.187Z",
       "rsi": {
         "value": 19.41,
         "signal": "Oversold"
@@ -1264,7 +1400,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2016.22,
+        "value": 2014.7,
         "signal": "Sell"
       },
       "bb": {
@@ -1311,8 +1447,8 @@
       "previousClose": 9200,
       "change": 57,
       "changePercent": 0.62,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:22.466Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:43.553Z",
       "rsi": {
         "value": 71.38,
         "signal": "Overbought"
@@ -1332,7 +1468,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 8237.83,
+        "value": 8235.78,
         "signal": "Buy"
       },
       "bb": {
@@ -1379,8 +1515,8 @@
       "previousClose": 163.35000610351562,
       "change": -4.65,
       "changePercent": -2.85,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:22.809Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:43.919Z",
       "rsi": {
         "value": 48.55,
         "signal": "Neutral"
@@ -1400,7 +1536,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 161.63,
+        "value": 161.73,
         "signal": "Sell"
       },
       "bb": {
@@ -1447,8 +1583,8 @@
       "previousClose": 2608.300048828125,
       "change": -27.9,
       "changePercent": -1.07,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:23.153Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:44.302Z",
       "rsi": {
         "value": 61.78,
         "signal": "Neutral"
@@ -1468,7 +1604,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2560.73,
+        "value": 2560.44,
         "signal": "Buy"
       },
       "bb": {
@@ -1515,8 +1651,8 @@
       "previousClose": 1252.5999755859375,
       "change": -27.6,
       "changePercent": -2.2,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:23.498Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:44.660Z",
       "rsi": {
         "value": 32.89,
         "signal": "Neutral"
@@ -1536,7 +1672,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1443,
+        "value": 1442.34,
         "signal": "Sell"
       },
       "bb": {
@@ -1583,8 +1719,8 @@
       "previousClose": 1935.4000244140625,
       "change": 43.8,
       "changePercent": 2.26,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:23.832Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:45.010Z",
       "rsi": {
         "value": 73.74,
         "signal": "Overbought"
@@ -1604,7 +1740,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1278.62,
+        "value": 1279.66,
         "signal": "Buy"
       },
       "bb": {
@@ -1651,8 +1787,8 @@
       "previousClose": 984.9000244140625,
       "change": -1.4,
       "changePercent": -0.14,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:24.172Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:45.356Z",
       "rsi": {
         "value": 56.15,
         "signal": "Neutral"
@@ -1672,7 +1808,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 993.27,
+        "value": 994.89,
         "signal": "Sell"
       },
       "bb": {
@@ -1719,8 +1855,8 @@
       "previousClose": 1799,
       "change": -2.5,
       "changePercent": -0.14,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:24.517Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:45.790Z",
       "rsi": {
         "value": 60.29,
         "signal": "Neutral"
@@ -1740,7 +1876,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1540.14,
+        "value": 1541.35,
         "signal": "Buy"
       },
       "bb": {
@@ -1787,8 +1923,8 @@
       "previousClose": 1446,
       "change": -57.4,
       "changePercent": -3.97,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:24.868Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:46.157Z",
       "rsi": {
         "value": 63.87,
         "signal": "Neutral"
@@ -1808,7 +1944,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1276.27,
+        "value": 1276.04,
         "signal": "Buy"
       },
       "bb": {
@@ -1855,8 +1991,8 @@
       "previousClose": 10765,
       "change": -122,
       "changePercent": -1.13,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:25.207Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:46.510Z",
       "rsi": {
         "value": 49.2,
         "signal": "Neutral"
@@ -1876,7 +2012,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 10431.42,
+        "value": 10434.88,
         "signal": "Buy"
       },
       "bb": {
@@ -1923,8 +2059,8 @@
       "previousClose": 1892,
       "change": -11.9,
       "changePercent": -0.63,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:25.619Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:46.887Z",
       "rsi": {
         "value": 62.23,
         "signal": "Neutral"
@@ -1944,7 +2080,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1862.8,
+        "value": 1862.75,
         "signal": "Buy"
       },
       "bb": {
@@ -1991,8 +2127,8 @@
       "previousClose": 1122,
       "change": -26.5,
       "changePercent": -2.36,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:26.038Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:47.250Z",
       "rsi": {
         "value": 60.72,
         "signal": "Neutral"
@@ -2012,7 +2148,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1001.32,
+        "value": 1000.66,
         "signal": "Buy"
       },
       "bb": {
@@ -2059,8 +2195,8 @@
       "previousClose": 175.07000732421875,
       "change": -2.67,
       "changePercent": -1.53,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:26.372Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:47.620Z",
       "rsi": {
         "value": 55.45,
         "signal": "Neutral"
@@ -2080,7 +2216,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 172.71,
+        "value": 172.68,
         "signal": "Sell"
       },
       "bb": {
@@ -2127,8 +2263,8 @@
       "previousClose": 287,
       "change": -11.42,
       "changePercent": -3.98,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:26.718Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:47.979Z",
       "rsi": {
         "value": 64.49,
         "signal": "Neutral"
@@ -2148,7 +2284,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 258.26,
+        "value": 258.71,
         "signal": "Buy"
       },
       "bb": {
@@ -2195,8 +2331,8 @@
       "previousClose": 164.6999969482422,
       "change": -5.69,
       "changePercent": -3.45,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:27.064Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:48.341Z",
       "rsi": {
         "value": 66.36,
         "signal": "Neutral"
@@ -2216,7 +2352,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 143.37,
+        "value": 143.48,
         "signal": "Buy"
       },
       "bb": {
@@ -2263,8 +2399,8 @@
       "previousClose": 1034.5,
       "change": -14.5,
       "changePercent": -1.4,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:27.398Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:48.689Z",
       "rsi": {
         "value": 42.65,
         "signal": "Neutral"
@@ -2284,7 +2420,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1238.91,
+        "value": 1237.66,
         "signal": "Sell"
       },
       "bb": {
@@ -2331,8 +2467,8 @@
       "previousClose": 402,
       "change": -6.2,
       "changePercent": -1.54,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:27.742Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:49.060Z",
       "rsi": {
         "value": 54.31,
         "signal": "Neutral"
@@ -2352,7 +2488,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 403.6,
+        "value": 404.15,
         "signal": "Sell"
       },
       "bb": {
@@ -2399,8 +2535,8 @@
       "previousClose": 1750,
       "change": -28,
       "changePercent": -1.6,
-      "candles": 246,
-      "asOf": "2026-11-24T20:43:28.093Z",
+      "candles": 245,
+      "asOf": "2026-11-25T19:59:49.430Z",
       "rsi": {
         "value": 43.08,
         "signal": "Neutral"
@@ -2420,7 +2556,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1846.12,
+        "value": 1845.9,
         "signal": "Sell"
       },
       "bb": {
@@ -2467,8 +2603,8 @@
       "previousClose": 2161.699951171875,
       "change": -33.2,
       "changePercent": -1.54,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:28.437Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:49.864Z",
       "rsi": {
         "value": 64.83,
         "signal": "Neutral"
@@ -2488,7 +2624,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1940.13,
+        "value": 1940.94,
         "signal": "Buy"
       },
       "bb": {
@@ -2535,8 +2671,8 @@
       "previousClose": 433.6499938964844,
       "change": -17.95,
       "changePercent": -4.14,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:28.785Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:50.221Z",
       "rsi": {
         "value": 46.93,
         "signal": "Neutral"
@@ -2556,7 +2692,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 382.09,
+        "value": 382.52,
         "signal": "Buy"
       },
       "bb": {
@@ -2603,8 +2739,8 @@
       "previousClose": 364.3999938964844,
       "change": -7.7,
       "changePercent": -2.11,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:29.126Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:50.575Z",
       "rsi": {
         "value": 47.46,
         "signal": "Neutral"
@@ -2624,7 +2760,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 386.62,
+        "value": 386.45,
         "signal": "Sell"
       },
       "bb": {
@@ -2671,8 +2807,8 @@
       "previousClose": 1791,
       "change": -5.9,
       "changePercent": -0.33,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:29.469Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:50.933Z",
       "rsi": {
         "value": 71.58,
         "signal": "Overbought"
@@ -2692,7 +2828,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1639.21,
+        "value": 1635.91,
         "signal": "Buy"
       },
       "bb": {
@@ -2739,8 +2875,8 @@
       "previousClose": 49360,
       "change": -560,
       "changePercent": -1.13,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:29.812Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:51.304Z",
       "rsi": {
         "value": 52.47,
         "signal": "Neutral"
@@ -2760,7 +2896,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 42680.92,
+        "value": 42644.18,
         "signal": "Buy"
       },
       "bb": {
@@ -2807,8 +2943,8 @@
       "previousClose": 314.1000061035156,
       "change": -8.75,
       "changePercent": -2.79,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:30.232Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:51.670Z",
       "rsi": {
         "value": 51.43,
         "signal": "Neutral"
@@ -2828,7 +2964,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 315.11,
+        "value": 314.78,
         "signal": "Sell"
       },
       "bb": {
@@ -2875,8 +3011,8 @@
       "previousClose": 4900,
       "change": -69.3,
       "changePercent": -1.41,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:30.647Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:52.039Z",
       "rsi": {
         "value": 52.21,
         "signal": "Neutral"
@@ -2896,7 +3032,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 5254.52,
+        "value": 5258.92,
         "signal": "Sell"
       },
       "bb": {
@@ -2943,8 +3079,8 @@
       "previousClose": 3781,
       "change": -24,
       "changePercent": -0.63,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:30.990Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:52.392Z",
       "rsi": {
         "value": 58.3,
         "signal": "Neutral"
@@ -2964,7 +3100,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3402.61,
+        "value": 3405.89,
         "signal": "Buy"
       },
       "bb": {
@@ -3011,8 +3147,8 @@
       "previousClose": 724.6500244140625,
       "change": -2.5,
       "changePercent": -0.34,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:31.321Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:52.742Z",
       "rsi": {
         "value": 54.3,
         "signal": "Neutral"
@@ -3032,7 +3168,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 735.13,
+        "value": 734.92,
         "signal": "Sell"
       },
       "bb": {
@@ -3079,8 +3215,8 @@
       "previousClose": 138.9199981689453,
       "change": -5.17,
       "changePercent": -3.72,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:31.732Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:53.097Z",
       "rsi": {
         "value": 61.09,
         "signal": "Neutral"
@@ -3100,7 +3236,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 130.83,
+        "value": 131,
         "signal": "Buy"
       },
       "bb": {
@@ -3147,8 +3283,8 @@
       "previousClose": 1430,
       "change": -35,
       "changePercent": -2.45,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:32.069Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:53.459Z",
       "rsi": {
         "value": 57.56,
         "signal": "Neutral"
@@ -3168,7 +3304,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1348.15,
+        "value": 1346.99,
         "signal": "Buy"
       },
       "bb": {
@@ -3215,8 +3351,8 @@
       "previousClose": 792,
       "change": -1.4,
       "changePercent": -0.18,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:32.420Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:53.832Z",
       "rsi": {
         "value": 42.57,
         "signal": "Neutral"
@@ -3236,7 +3372,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 823.29,
+        "value": 823.25,
         "signal": "Sell"
       },
       "bb": {
@@ -3283,8 +3419,8 @@
       "previousClose": 1874.5999755859375,
       "change": -43.6,
       "changePercent": -2.33,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:32.770Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:54.199Z",
       "rsi": {
         "value": 62.72,
         "signal": "Neutral"
@@ -3304,7 +3440,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1699.43,
+        "value": 1702.31,
         "signal": "Buy"
       },
       "bb": {
@@ -3351,8 +3487,8 @@
       "previousClose": 1415,
       "change": -15.1,
       "changePercent": -1.07,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:33.120Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:54.572Z",
       "rsi": {
         "value": 54.67,
         "signal": "Neutral"
@@ -3372,7 +3508,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1394.41,
+        "value": 1394.71,
         "signal": "Buy"
       },
       "bb": {
@@ -3419,8 +3555,8 @@
       "previousClose": 390,
       "change": -8,
       "changePercent": -2.05,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:33.475Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:54.926Z",
       "rsi": {
         "value": 35.47,
         "signal": "Neutral"
@@ -3440,7 +3576,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 416.84,
+        "value": 416.63,
         "signal": "Sell"
       },
       "bb": {
@@ -3487,8 +3623,8 @@
       "previousClose": 1125,
       "change": -35,
       "changePercent": -3.11,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:33.879Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:55.278Z",
       "rsi": {
         "value": 33.52,
         "signal": "Neutral"
@@ -3508,7 +3644,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1407.13,
+        "value": 1408.42,
         "signal": "Sell"
       },
       "bb": {
@@ -3555,8 +3691,8 @@
       "previousClose": 2086.699951171875,
       "change": 55.6,
       "changePercent": 2.66,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:34.221Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:55.634Z",
       "rsi": {
         "value": 68.75,
         "signal": "Neutral"
@@ -3576,7 +3712,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1728.31,
+        "value": 1730.32,
         "signal": "Buy"
       },
       "bb": {
@@ -3623,8 +3759,8 @@
       "previousClose": 1760,
       "change": -4.5,
       "changePercent": -0.26,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:34.560Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:55.991Z",
       "rsi": {
         "value": 55.05,
         "signal": "Neutral"
@@ -3644,7 +3780,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1927.73,
+        "value": 1928.67,
         "signal": "Sell"
       },
       "bb": {
@@ -3691,8 +3827,8 @@
       "previousClose": 438.3500061035156,
       "change": -11.1,
       "changePercent": -2.53,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:34.904Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:56.352Z",
       "rsi": {
         "value": 41.66,
         "signal": "Neutral"
@@ -3712,7 +3848,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 477.28,
+        "value": 477.08,
         "signal": "Sell"
       },
       "bb": {
@@ -3759,8 +3895,8 @@
       "previousClose": 1996,
       "change": -24.3,
       "changePercent": -1.22,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:35.312Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:56.717Z",
       "rsi": {
         "value": 60.75,
         "signal": "Neutral"
@@ -3780,7 +3916,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1984.37,
+        "value": 1984.64,
         "signal": "Sell"
       },
       "bb": {
@@ -3827,8 +3963,8 @@
       "previousClose": 223.39999389648438,
       "change": -4.4,
       "changePercent": -1.97,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:35.649Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:57.072Z",
       "rsi": {
         "value": 56.59,
         "signal": "Neutral"
@@ -3848,7 +3984,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 239.8,
+        "value": 239.77,
         "signal": "Sell"
       },
       "bb": {
@@ -3895,8 +4031,8 @@
       "previousClose": 248.8000030517578,
       "change": -3.26,
       "changePercent": -1.31,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:36.069Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:57.433Z",
       "rsi": {
         "value": 64,
         "signal": "Neutral"
@@ -3916,7 +4052,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 215.27,
+        "value": 215.43,
         "signal": "Buy"
       },
       "bb": {
@@ -3963,8 +4099,8 @@
       "previousClose": 4100,
       "change": -47.2,
       "changePercent": -1.15,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:36.410Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:57.787Z",
       "rsi": {
         "value": 38.09,
         "signal": "Neutral"
@@ -3984,7 +4120,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 4871.55,
+        "value": 4872.6,
         "signal": "Sell"
       },
       "bb": {
@@ -4031,8 +4167,8 @@
       "previousClose": 393.1000061035156,
       "change": 5.9,
       "changePercent": 1.5,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:36.755Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:58.152Z",
       "rsi": {
         "value": 61.99,
         "signal": "Neutral"
@@ -4052,7 +4188,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 421.87,
+        "value": 422.04,
         "signal": "Sell"
       },
       "bb": {
@@ -4099,8 +4235,8 @@
       "previousClose": 4215,
       "change": 10,
       "changePercent": 0.24,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:37.091Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:58.508Z",
       "rsi": {
         "value": 54.87,
         "signal": "Neutral"
@@ -4120,7 +4256,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3978.67,
+        "value": 3979.11,
         "signal": "Buy"
       },
       "bb": {
@@ -4167,8 +4303,8 @@
       "previousClose": 458.8999938964844,
       "change": -1.9,
       "changePercent": -0.41,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:37.424Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:58.853Z",
       "rsi": {
         "value": 65.78,
         "signal": "Neutral"
@@ -4188,7 +4324,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 436.89,
+        "value": 437.3,
         "signal": "Buy"
       },
       "bb": {
@@ -4235,8 +4371,8 @@
       "previousClose": 11180.5,
       "change": 22.5,
       "changePercent": 0.2,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:37.775Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:59.210Z",
       "rsi": {
         "value": 68.7,
         "signal": "Neutral"
@@ -4256,7 +4392,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 8205.05,
+        "value": 8209.57,
         "signal": "Buy"
       },
       "bb": {
@@ -4303,8 +4439,8 @@
       "previousClose": 13120,
       "change": 270,
       "changePercent": 2.06,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:38.113Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:59.570Z",
       "rsi": {
         "value": 62.1,
         "signal": "Neutral"
@@ -4324,7 +4460,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 12803.53,
+        "value": 12780.63,
         "signal": "Buy"
       },
       "bb": {
@@ -4371,8 +4507,8 @@
       "previousClose": 785,
       "change": 9.1,
       "changePercent": 1.16,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:38.474Z",
+      "candles": 246,
+      "asOf": "2026-11-25T19:59:59.928Z",
       "rsi": {
         "value": 75.48,
         "signal": "Overbought"
@@ -4392,7 +4528,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 664.69,
+        "value": 665,
         "signal": "Buy"
       },
       "bb": {
@@ -4439,8 +4575,8 @@
       "previousClose": 3490,
       "change": -84.6,
       "changePercent": -2.42,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:38.803Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:01.593Z",
       "rsi": {
         "value": 47.12,
         "signal": "Neutral"
@@ -4460,7 +4596,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 3812.82,
+        "value": 3812.92,
         "signal": "Sell"
       },
       "bb": {
@@ -4507,8 +4643,8 @@
       "previousClose": 1390.199951171875,
       "change": -10.1,
       "changePercent": -0.73,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:39.150Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:01.954Z",
       "rsi": {
         "value": 64.44,
         "signal": "Neutral"
@@ -4528,7 +4664,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1255.21,
+        "value": 1256.05,
         "signal": "Buy"
       },
       "bb": {
@@ -4575,8 +4711,8 @@
       "previousClose": 8113,
       "change": 59.5,
       "changePercent": 0.73,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:39.498Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:02.325Z",
       "rsi": {
         "value": 71.21,
         "signal": "Overbought"
@@ -4596,7 +4732,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 7442.61,
+        "value": 7439.19,
         "signal": "Buy"
       },
       "bb": {
@@ -4643,8 +4779,8 @@
       "previousClose": 2944,
       "change": 32.5,
       "changePercent": 1.1,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:39.895Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:02.687Z",
       "rsi": {
         "value": 49.92,
         "signal": "Neutral"
@@ -4664,7 +4800,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 3138.94,
+        "value": 3133.36,
         "signal": "Sell"
       },
       "bb": {
@@ -4711,8 +4847,8 @@
       "previousClose": 364,
       "change": -1.9,
       "changePercent": -0.52,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:40.233Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:03.038Z",
       "rsi": {
         "value": 59.79,
         "signal": "Neutral"
@@ -4732,7 +4868,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 305.03,
+        "value": 305.14,
         "signal": "Buy"
       },
       "bb": {
@@ -4779,8 +4915,8 @@
       "previousClose": 373.5,
       "change": -13.7,
       "changePercent": -3.67,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:40.585Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:03.475Z",
       "rsi": {
         "value": 56.9,
         "signal": "Neutral"
@@ -4800,7 +4936,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 320.08,
+        "value": 320.75,
         "signal": "Buy"
       },
       "bb": {
@@ -4847,8 +4983,8 @@
       "previousClose": 20285,
       "change": -187,
       "changePercent": -0.92,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:40.919Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:03.832Z",
       "rsi": {
         "value": 67.46,
         "signal": "Neutral"
@@ -4868,7 +5004,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 18443.93,
+        "value": 18449.4,
         "signal": "Buy"
       },
       "bb": {
@@ -4915,8 +5051,8 @@
       "previousClose": 825,
       "change": -16,
       "changePercent": -1.94,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:41.248Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:04.209Z",
       "rsi": {
         "value": 55.38,
         "signal": "Neutral"
@@ -4936,7 +5072,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 873.06,
+        "value": 872.91,
         "signal": "Sell"
       },
       "bb": {
@@ -4983,8 +5119,8 @@
       "previousClose": 191.44000244140625,
       "change": -5.84,
       "changePercent": -3.05,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:41.597Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:04.590Z",
       "rsi": {
         "value": 57.61,
         "signal": "Neutral"
@@ -5004,7 +5140,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 172.26,
+        "value": 172.19,
         "signal": "Buy"
       },
       "bb": {
@@ -5051,8 +5187,8 @@
       "previousClose": 2648,
       "change": 9,
       "changePercent": 0.34,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:41.945Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:04.953Z",
       "rsi": {
         "value": 67.07,
         "signal": "Neutral"
@@ -5072,7 +5208,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2271.2,
+        "value": 2274.54,
         "signal": "Buy"
       },
       "bb": {
@@ -5119,8 +5255,8 @@
       "previousClose": 105,
       "change": -2.68,
       "changePercent": -2.55,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:42.279Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:05.317Z",
       "rsi": {
         "value": 61.48,
         "signal": "Neutral"
@@ -5140,7 +5276,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 99.12,
+        "value": 99.16,
         "signal": "Buy"
       },
       "bb": {
@@ -5187,8 +5323,8 @@
       "previousClose": 1785,
       "change": -38.1,
       "changePercent": -2.13,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:42.624Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:05.673Z",
       "rsi": {
         "value": 43.11,
         "signal": "Neutral"
@@ -5208,7 +5344,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2106.86,
+        "value": 2103.95,
         "signal": "Sell"
       },
       "bb": {
@@ -5255,8 +5391,8 @@
       "previousClose": 919.5,
       "change": -7.2,
       "changePercent": -0.78,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:42.971Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:06.043Z",
       "rsi": {
         "value": 62.93,
         "signal": "Neutral"
@@ -5276,7 +5412,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 979.49,
+        "value": 982.32,
         "signal": "Sell"
       },
       "bb": {
@@ -5323,8 +5459,8 @@
       "previousClose": 1930.199951171875,
       "change": -7.2,
       "changePercent": -0.37,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:43.312Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:06.462Z",
       "rsi": {
         "value": 69.43,
         "signal": "Neutral"
@@ -5344,7 +5480,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1829.84,
+        "value": 1833.9,
         "signal": "Buy"
       },
       "bb": {
@@ -5391,8 +5527,8 @@
       "previousClose": 3103.699951171875,
       "change": -28.5,
       "changePercent": -0.92,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:43.726Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:06.828Z",
       "rsi": {
         "value": 51.13,
         "signal": "Neutral"
@@ -5412,7 +5548,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3017.73,
+        "value": 3017.57,
         "signal": "Buy"
       },
       "bb": {
@@ -5459,8 +5595,8 @@
       "previousClose": 4235,
       "change": -40,
       "changePercent": -0.94,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:44.080Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:07.204Z",
       "rsi": {
         "value": 50.27,
         "signal": "Neutral"
@@ -5480,7 +5616,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 4098.67,
+        "value": 4097.95,
         "signal": "Buy"
       },
       "bb": {
@@ -5527,8 +5663,8 @@
       "previousClose": 4809,
       "change": -29,
       "changePercent": -0.6,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:44.409Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:07.565Z",
       "rsi": {
         "value": 46.19,
         "signal": "Neutral"
@@ -5548,7 +5684,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 4614.96,
+        "value": 4614.66,
         "signal": "Buy"
       },
       "bb": {
@@ -5595,8 +5731,8 @@
       "previousClose": 1211,
       "change": -27,
       "changePercent": -2.23,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:44.820Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:07.929Z",
       "rsi": {
         "value": 61.06,
         "signal": "Neutral"
@@ -5616,7 +5752,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1206.67,
+        "value": 1206.23,
         "signal": "Sell"
       },
       "bb": {
@@ -5663,8 +5799,8 @@
       "previousClose": 1344.4000244140625,
       "change": 19.9,
       "changePercent": 1.48,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:45.227Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:08.290Z",
       "rsi": {
         "value": 49.56,
         "signal": "Neutral"
@@ -5684,7 +5820,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1345.27,
+        "value": 1344.48,
         "signal": "Buy"
       },
       "bb": {
@@ -5731,8 +5867,8 @@
       "previousClose": 2697,
       "change": -15,
       "changePercent": -0.56,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:45.560Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:08.687Z",
       "rsi": {
         "value": 63.6,
         "signal": "Neutral"
@@ -5752,7 +5888,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2546.93,
+        "value": 2545.46,
         "signal": "Buy"
       },
       "bb": {
@@ -5799,8 +5935,8 @@
       "previousClose": 846,
       "change": -28.2,
       "changePercent": -3.33,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:45.903Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:09.071Z",
       "rsi": {
         "value": 65.19,
         "signal": "Neutral"
@@ -5820,7 +5956,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 788.94,
+        "value": 788.14,
         "signal": "Buy"
       },
       "bb": {
@@ -5867,8 +6003,8 @@
       "previousClose": 588.6500244140625,
       "change": -13.7,
       "changePercent": -2.33,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:46.241Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:09.438Z",
       "rsi": {
         "value": 55.71,
         "signal": "Neutral"
@@ -5888,7 +6024,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 592.92,
+        "value": 593.34,
         "signal": "Sell"
       },
       "bb": {
@@ -5935,8 +6071,8 @@
       "previousClose": 5536,
       "change": -1,
       "changePercent": -0.02,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:46.653Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:09.801Z",
       "rsi": {
         "value": 60.63,
         "signal": "Neutral"
@@ -5956,7 +6092,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 5350.11,
+        "value": 5358.61,
         "signal": "Buy"
       },
       "bb": {
@@ -6003,8 +6139,8 @@
       "previousClose": 929.5,
       "change": -29.05,
       "changePercent": -3.13,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:47.073Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:10.181Z",
       "rsi": {
         "value": 43.15,
         "signal": "Neutral"
@@ -6024,7 +6160,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 949.87,
+        "value": 951.12,
         "signal": "Sell"
       },
       "bb": {
@@ -6071,8 +6207,8 @@
       "previousClose": 396.3500061035156,
       "change": -11.35,
       "changePercent": -2.86,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:47.423Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:10.571Z",
       "rsi": {
         "value": 57.72,
         "signal": "Neutral"
@@ -6092,7 +6228,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 384.82,
+        "value": 384.15,
         "signal": "Buy"
       },
       "bb": {
@@ -6139,8 +6275,8 @@
       "previousClose": 2052.5,
       "change": -33.4,
       "changePercent": -1.63,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:47.838Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:10.944Z",
       "rsi": {
         "value": 58.82,
         "signal": "Neutral"
@@ -6160,7 +6296,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2091.05,
+        "value": 2090.19,
         "signal": "Sell"
       },
       "bb": {
@@ -6207,8 +6343,8 @@
       "previousClose": 521.5999755859375,
       "change": 7.35,
       "changePercent": 1.41,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:48.177Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:11.300Z",
       "rsi": {
         "value": 44.4,
         "signal": "Neutral"
@@ -6228,7 +6364,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 556.07,
+        "value": 556.8,
         "signal": "Sell"
       },
       "bb": {
@@ -6275,8 +6411,8 @@
       "previousClose": 2215,
       "change": -60,
       "changePercent": -2.71,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:48.522Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:11.651Z",
       "rsi": {
         "value": 58.59,
         "signal": "Neutral"
@@ -6296,7 +6432,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2072.3,
+        "value": 2071.99,
         "signal": "Buy"
       },
       "bb": {
@@ -6343,8 +6479,8 @@
       "previousClose": 1640,
       "change": -54.5,
       "changePercent": -3.32,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:48.869Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:12.024Z",
       "rsi": {
         "value": 65.34,
         "signal": "Neutral"
@@ -6364,7 +6500,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1391.91,
+        "value": 1391,
         "signal": "Buy"
       },
       "bb": {
@@ -6411,8 +6547,8 @@
       "previousClose": 1736,
       "change": 6.6,
       "changePercent": 0.38,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:49.215Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:12.456Z",
       "rsi": {
         "value": 65.16,
         "signal": "Neutral"
@@ -6432,7 +6568,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1712.39,
+        "value": 1712.52,
         "signal": "Buy"
       },
       "bb": {
@@ -6479,8 +6615,8 @@
       "previousClose": 462,
       "change": 3,
       "changePercent": 0.65,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:49.546Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:12.816Z",
       "rsi": {
         "value": 60.3,
         "signal": "Neutral"
@@ -6500,7 +6636,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 506.75,
+        "value": 507.17,
         "signal": "Sell"
       },
       "bb": {
@@ -6547,8 +6683,8 @@
       "previousClose": 12.149999618530273,
       "change": -0.24,
       "changePercent": -1.98,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:49.942Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:13.179Z",
       "rsi": {
         "value": 39.3,
         "signal": "Neutral"
@@ -6615,8 +6751,8 @@
       "previousClose": 87.26000213623047,
       "change": -1.86,
       "changePercent": -2.13,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:50.341Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:13.674Z",
       "rsi": {
         "value": 63.8,
         "signal": "Neutral"
@@ -6636,7 +6772,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 78.9,
+        "value": 79.01,
         "signal": "Buy"
       },
       "bb": {
@@ -6674,74 +6810,6 @@
         "totalIndicators": 10
       }
     },
-    "IEX": {
-      "yahooSymbol": "IEX.NS",
-      "lastOpen": 113.5,
-      "lastHigh": 114.80000305175781,
-      "lastLow": 108.4000015258789,
-      "lastClose": 109.1500015258789,
-      "previousClose": 113.1500015258789,
-      "change": -4,
-      "changePercent": -3.54,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:50.676Z",
-      "rsi": {
-        "value": 46.07,
-        "signal": "Neutral"
-      },
-      "macd": {
-        "value": 1.43,
-        "signal": 1.32,
-        "histogram": 0.11,
-        "trend": "Bullish"
-      },
-      "ema20": {
-        "value": 111.38,
-        "signal": "Sell"
-      },
-      "ema50": {
-        "value": 111.65,
-        "signal": "Sell"
-      },
-      "ema200": {
-        "value": 120.5,
-        "signal": "Sell"
-      },
-      "bb": {
-        "upper": 119.91,
-        "middle": 110.32,
-        "lower": 100.73,
-        "signal": "Neutral"
-      },
-      "adx": {
-        "value": 24.23,
-        "plusDI": 21.58,
-        "minusDI": 23.18,
-        "signal": "Weak/No Trend"
-      },
-      "stochastic": {
-        "k": 52.88,
-        "d": 69.68,
-        "signal": "Neutral"
-      },
-      "williamsR": {
-        "value": -86.4,
-        "signal": "Oversold"
-      },
-      "superTrend": {
-        "value": 106.97,
-        "trend": "Bullish",
-        "signal": "Buy"
-      },
-      "overallRating": {
-        "overall": "Neutral",
-        "bullishPct": 30,
-        "bearishPct": 40,
-        "bullishCount": 3,
-        "bearishCount": 4,
-        "totalIndicators": 10
-      }
-    },
     "INDHOTEL": {
       "yahooSymbol": "INDHOTEL.NS",
       "lastOpen": 911.9500122070312,
@@ -6751,8 +6819,8 @@
       "previousClose": 912,
       "change": -6,
       "changePercent": -0.66,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:51.017Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:14.043Z",
       "rsi": {
         "value": 69.08,
         "signal": "Neutral"
@@ -6772,7 +6840,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 736.5,
+        "value": 736.96,
         "signal": "Buy"
       },
       "bb": {
@@ -6819,8 +6887,8 @@
       "previousClose": 950,
       "change": -17,
       "changePercent": -1.79,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:51.429Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:14.474Z",
       "rsi": {
         "value": 63.58,
         "signal": "Neutral"
@@ -6840,7 +6908,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 862.42,
+        "value": 863.99,
         "signal": "Buy"
       },
       "bb": {
@@ -6887,8 +6955,8 @@
       "previousClose": 5587.60009765625,
       "change": -64.6,
       "changePercent": -1.16,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:51.773Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:14.830Z",
       "rsi": {
         "value": 63.06,
         "signal": "Neutral"
@@ -6908,7 +6976,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 5041.1,
+        "value": 5038.49,
         "signal": "Buy"
       },
       "bb": {
@@ -6955,8 +7023,8 @@
       "previousClose": 1003,
       "change": -40,
       "changePercent": -3.99,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:52.118Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:15.218Z",
       "rsi": {
         "value": 60.17,
         "signal": "Neutral"
@@ -6976,7 +7044,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 918.36,
+        "value": 918.69,
         "signal": "Buy"
       },
       "bb": {
@@ -7023,8 +7091,8 @@
       "previousClose": 387,
       "change": -6.75,
       "changePercent": -1.74,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:52.457Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:15.592Z",
       "rsi": {
         "value": 45.68,
         "signal": "Neutral"
@@ -7044,7 +7112,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 396.5,
+        "value": 396.8,
         "signal": "Sell"
       },
       "bb": {
@@ -7091,8 +7159,8 @@
       "previousClose": 1098,
       "change": 5.4,
       "changePercent": 0.49,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:52.808Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:15.956Z",
       "rsi": {
         "value": 45.39,
         "signal": "Neutral"
@@ -7112,7 +7180,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1195,
+        "value": 1193.51,
         "signal": "Sell"
       },
       "bb": {
@@ -7159,8 +7227,8 @@
       "previousClose": 55.459999084472656,
       "change": -1.76,
       "changePercent": -3.17,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:53.135Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:16.315Z",
       "rsi": {
         "value": 30.87,
         "signal": "Neutral"
@@ -7180,7 +7248,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 83.23,
+        "value": 83.13,
         "signal": "Sell"
       },
       "bb": {
@@ -7227,8 +7295,8 @@
       "previousClose": 150.5,
       "change": -5.5,
       "changePercent": -3.65,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:53.503Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:16.682Z",
       "rsi": {
         "value": 57.91,
         "signal": "Neutral"
@@ -7248,7 +7316,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 143.52,
+        "value": 143.38,
         "signal": "Buy"
       },
       "bb": {
@@ -7286,74 +7354,6 @@
         "totalIndicators": 10
       }
     },
-    "IREDA": {
-      "yahooSymbol": "IREDA.NS",
-      "lastOpen": 132.3699951171875,
-      "lastHigh": 132.39999389648438,
-      "lastLow": 126.87000274658203,
-      "lastClose": 132.1999969482422,
-      "previousClose": 131.6999969482422,
-      "change": 0.5,
-      "changePercent": 0.38,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:53.836Z",
-      "rsi": {
-        "value": 77.62,
-        "signal": "Overbought"
-      },
-      "macd": {
-        "value": 5.7,
-        "signal": 3.28,
-        "histogram": 2.42,
-        "trend": "Bullish"
-      },
-      "ema20": {
-        "value": 117.08,
-        "signal": "Buy"
-      },
-      "ema50": {
-        "value": 113.47,
-        "signal": "Buy"
-      },
-      "ema200": {
-        "value": 120.29,
-        "signal": "Buy"
-      },
-      "bb": {
-        "upper": 134.5,
-        "middle": 112.99,
-        "lower": 91.49,
-        "signal": "Neutral"
-      },
-      "adx": {
-        "value": 35.29,
-        "plusDI": 37.47,
-        "minusDI": 10.98,
-        "signal": "Strong Trend"
-      },
-      "stochastic": {
-        "k": 92.96,
-        "d": 87.83,
-        "signal": "Overbought"
-      },
-      "williamsR": {
-        "value": -4.37,
-        "signal": "Overbought"
-      },
-      "superTrend": {
-        "value": 112.57,
-        "trend": "Bullish",
-        "signal": "Buy"
-      },
-      "overallRating": {
-        "overall": "Bullish",
-        "bullishPct": 60,
-        "bearishPct": 30,
-        "bullishCount": 6,
-        "bearishCount": 3,
-        "totalIndicators": 10
-      }
-    },
     "IRFC": {
       "yahooSymbol": "IRFC.NS",
       "lastOpen": 84.4000015258789,
@@ -7363,8 +7363,8 @@
       "previousClose": 83.73999786376953,
       "change": -2.94,
       "changePercent": -3.51,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:54.168Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:17.050Z",
       "rsi": {
         "value": 50.64,
         "signal": "Neutral"
@@ -7384,7 +7384,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 91.19,
+        "value": 91.18,
         "signal": "Sell"
       },
       "bb": {
@@ -7431,8 +7431,8 @@
       "previousClose": 299.1000061035156,
       "change": 1.9,
       "changePercent": 0.64,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:54.511Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:17.444Z",
       "rsi": {
         "value": 73.02,
         "signal": "Overbought"
@@ -7452,7 +7452,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 295.63,
+        "value": 295.4,
         "signal": "Buy"
       },
       "bb": {
@@ -7499,8 +7499,8 @@
       "previousClose": 1131.9000244140625,
       "change": -0.6,
       "changePercent": -0.05,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:54.926Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:17.820Z",
       "rsi": {
         "value": 55.11,
         "signal": "Neutral"
@@ -7520,7 +7520,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1110.51,
+        "value": 1110.62,
         "signal": "Buy"
       },
       "bb": {
@@ -7567,8 +7567,8 @@
       "previousClose": 224.97000122070312,
       "change": -5.27,
       "changePercent": -2.34,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:55.264Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:18.162Z",
       "rsi": {
         "value": 46.73,
         "signal": "Neutral"
@@ -7588,7 +7588,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 241.16,
+        "value": 241.24,
         "signal": "Sell"
       },
       "bb": {
@@ -7635,8 +7635,8 @@
       "previousClose": 513.4000244140625,
       "change": -10.85,
       "changePercent": -2.11,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:55.607Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:18.518Z",
       "rsi": {
         "value": 48.27,
         "signal": "Neutral"
@@ -7656,7 +7656,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 517.26,
+        "value": 516.88,
         "signal": "Sell"
       },
       "bb": {
@@ -7703,8 +7703,8 @@
       "previousClose": 1337,
       "change": -25.1,
       "changePercent": -1.88,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:55.956Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:18.915Z",
       "rsi": {
         "value": 52.31,
         "signal": "Neutral"
@@ -7724,7 +7724,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1248.41,
+        "value": 1248.92,
         "signal": "Buy"
       },
       "bb": {
@@ -7771,8 +7771,8 @@
       "previousClose": 424.70001220703125,
       "change": -3.7,
       "changePercent": -0.87,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:56.360Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:19.287Z",
       "rsi": {
         "value": 43.42,
         "signal": "Neutral"
@@ -7792,7 +7792,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 469.06,
+        "value": 469.4,
         "signal": "Sell"
       },
       "bb": {
@@ -7839,8 +7839,8 @@
       "previousClose": 638.7000122070312,
       "change": 14.2,
       "changePercent": 2.22,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:56.691Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:19.640Z",
       "rsi": {
         "value": 59.31,
         "signal": "Neutral"
@@ -7860,7 +7860,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 519.03,
+        "value": 518.89,
         "signal": "Buy"
       },
       "bb": {
@@ -7907,8 +7907,8 @@
       "previousClose": 377,
       "change": 7.1,
       "changePercent": 1.88,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:57.033Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:20.014Z",
       "rsi": {
         "value": 61.03,
         "signal": "Neutral"
@@ -7928,7 +7928,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 319.19,
+        "value": 319.57,
         "signal": "Buy"
       },
       "bb": {
@@ -7975,8 +7975,8 @@
       "previousClose": 2910,
       "change": -101,
       "changePercent": -3.47,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:57.363Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:20.354Z",
       "rsi": {
         "value": 33.55,
         "signal": "Neutral"
@@ -7996,7 +7996,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 3689.39,
+        "value": 3685.25,
         "signal": "Sell"
       },
       "bb": {
@@ -8043,8 +8043,8 @@
       "previousClose": 3828.10009765625,
       "change": -27.5,
       "changePercent": -0.72,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:57.715Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:20.717Z",
       "rsi": {
         "value": 37.6,
         "signal": "Neutral"
@@ -8064,7 +8064,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 4636.74,
+        "value": 4633.64,
         "signal": "Sell"
       },
       "bb": {
@@ -8111,8 +8111,8 @@
       "previousClose": 934.9000244140625,
       "change": -5.15,
       "changePercent": -0.55,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:58.049Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:21.067Z",
       "rsi": {
         "value": 55.21,
         "signal": "Neutral"
@@ -8132,7 +8132,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 923.03,
+        "value": 923.45,
         "signal": "Buy"
       },
       "bb": {
@@ -8179,8 +8179,8 @@
       "previousClose": 515.7999877929688,
       "change": -12.95,
       "changePercent": -2.51,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:58.454Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:21.445Z",
       "rsi": {
         "value": 68.86,
         "signal": "Neutral"
@@ -8200,7 +8200,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 419.09,
+        "value": 418.79,
         "signal": "Buy"
       },
       "bb": {
@@ -8247,8 +8247,8 @@
       "previousClose": 519,
       "change": 6.5,
       "changePercent": 1.25,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:58.793Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:21.816Z",
       "rsi": {
         "value": 46.6,
         "signal": "Neutral"
@@ -8268,7 +8268,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 683.97,
+        "value": 681.73,
         "signal": "Sell"
       },
       "bb": {
@@ -8315,8 +8315,8 @@
       "previousClose": 2294.60009765625,
       "change": 76.1,
       "changePercent": 3.32,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:59.131Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:22.172Z",
       "rsi": {
         "value": 59.06,
         "signal": "Neutral"
@@ -8336,7 +8336,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1681.1,
+        "value": 1680.93,
         "signal": "Buy"
       },
       "bb": {
@@ -8383,8 +8383,8 @@
       "previousClose": 614.9000244140625,
       "change": -8.9,
       "changePercent": -1.45,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:59.492Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:22.549Z",
       "rsi": {
         "value": 66.99,
         "signal": "Neutral"
@@ -8404,7 +8404,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 539.53,
+        "value": 539.72,
         "signal": "Buy"
       },
       "bb": {
@@ -8451,8 +8451,8 @@
       "previousClose": 410.70001220703125,
       "change": -3.4,
       "changePercent": -0.83,
-      "candles": 247,
-      "asOf": "2026-11-24T20:43:59.860Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:22.903Z",
       "rsi": {
         "value": 56.89,
         "signal": "Neutral"
@@ -8472,7 +8472,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 410.65,
+        "value": 410.76,
         "signal": "Sell"
       },
       "bb": {
@@ -8519,8 +8519,8 @@
       "previousClose": 1218.699951171875,
       "change": 0.3,
       "changePercent": 0.02,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:00.241Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:23.250Z",
       "rsi": {
         "value": 63.85,
         "signal": "Neutral"
@@ -8540,7 +8540,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1088,
+        "value": 1088.02,
         "signal": "Buy"
       },
       "bb": {
@@ -8587,8 +8587,8 @@
       "previousClose": 4209.10009765625,
       "change": -109.2,
       "changePercent": -2.59,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:00.587Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:23.617Z",
       "rsi": {
         "value": 59.08,
         "signal": "Neutral"
@@ -8608,7 +8608,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3947.07,
+        "value": 3945.65,
         "signal": "Buy"
       },
       "bb": {
@@ -8655,8 +8655,8 @@
       "previousClose": 272.1000061035156,
       "change": 1.9,
       "changePercent": 0.7,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:00.924Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:23.997Z",
       "rsi": {
         "value": 53.67,
         "signal": "Neutral"
@@ -8676,7 +8676,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 286.85,
+        "value": 287.22,
         "signal": "Sell"
       },
       "bb": {
@@ -8723,8 +8723,8 @@
       "previousClose": 4166.39990234375,
       "change": 48.6,
       "changePercent": 1.17,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:01.261Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:24.347Z",
       "rsi": {
         "value": 51.24,
         "signal": "Neutral"
@@ -8744,7 +8744,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 4495.94,
+        "value": 4488.34,
         "signal": "Sell"
       },
       "bb": {
@@ -8791,8 +8791,8 @@
       "previousClose": 2014,
       "change": -38.4,
       "changePercent": -1.91,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:01.671Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:24.816Z",
       "rsi": {
         "value": 46.08,
         "signal": "Neutral"
@@ -8812,7 +8812,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2152.58,
+        "value": 2156.22,
         "signal": "Sell"
       },
       "bb": {
@@ -8859,8 +8859,8 @@
       "previousClose": 3545,
       "change": -57.6,
       "changePercent": -1.62,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:02.023Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:25.183Z",
       "rsi": {
         "value": 68.97,
         "signal": "Neutral"
@@ -8880,7 +8880,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3220.13,
+        "value": 3218.29,
         "signal": "Buy"
       },
       "bb": {
@@ -8927,8 +8927,8 @@
       "previousClose": 99.44999694824219,
       "change": -1.89,
       "changePercent": -1.9,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:02.366Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:25.601Z",
       "rsi": {
         "value": 72.33,
         "signal": "Overbought"
@@ -8948,7 +8948,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 78.65,
+        "value": 78.77,
         "signal": "Buy"
       },
       "bb": {
@@ -8995,8 +8995,8 @@
       "previousClose": 280.5,
       "change": -9.5,
       "changePercent": -3.39,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:02.708Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:25.970Z",
       "rsi": {
         "value": 29.93,
         "signal": "Oversold"
@@ -9016,7 +9016,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 311.77,
+        "value": 312.11,
         "signal": "Sell"
       },
       "bb": {
@@ -9063,8 +9063,8 @@
       "previousClose": 2665,
       "change": -49.9,
       "changePercent": -1.87,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:03.042Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:26.320Z",
       "rsi": {
         "value": 58.96,
         "signal": "Neutral"
@@ -9084,7 +9084,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2381.79,
+        "value": 2383.43,
         "signal": "Buy"
       },
       "bb": {
@@ -9131,8 +9131,8 @@
       "previousClose": 917,
       "change": 2.5,
       "changePercent": 0.27,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:03.401Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:26.699Z",
       "rsi": {
         "value": 68.24,
         "signal": "Neutral"
@@ -9152,7 +9152,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 814.18,
+        "value": 813.79,
         "signal": "Buy"
       },
       "bb": {
@@ -9199,8 +9199,8 @@
       "previousClose": 14011,
       "change": -1,
       "changePercent": -0.01,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:03.775Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:27.061Z",
       "rsi": {
         "value": 75.99,
         "signal": "Overbought"
@@ -9220,7 +9220,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 13335.04,
+        "value": 13329.15,
         "signal": "Buy"
       },
       "bb": {
@@ -9267,8 +9267,8 @@
       "previousClose": 1081,
       "change": 8.55,
       "changePercent": 0.79,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:04.107Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:27.477Z",
       "rsi": {
         "value": 79.83,
         "signal": "Overbought"
@@ -9288,7 +9288,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1011.28,
+        "value": 1011.48,
         "signal": "Buy"
       },
       "bb": {
@@ -9335,8 +9335,8 @@
       "previousClose": 1841.5,
       "change": -40.5,
       "changePercent": -2.2,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:04.446Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:27.823Z",
       "rsi": {
         "value": 37.42,
         "signal": "Neutral"
@@ -9356,7 +9356,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2295.97,
+        "value": 2292.29,
         "signal": "Sell"
       },
       "bb": {
@@ -9403,8 +9403,8 @@
       "previousClose": 3535,
       "change": 46.6,
       "changePercent": 1.32,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:04.790Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:28.177Z",
       "rsi": {
         "value": 57.29,
         "signal": "Neutral"
@@ -9424,7 +9424,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2952.89,
+        "value": 2952.92,
         "signal": "Buy"
       },
       "bb": {
@@ -9471,8 +9471,8 @@
       "previousClose": 1435.0999755859375,
       "change": -3.2,
       "changePercent": -0.22,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:05.128Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:28.536Z",
       "rsi": {
         "value": 63.86,
         "signal": "Neutral"
@@ -9492,7 +9492,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1512.17,
+        "value": 1513.74,
         "signal": "Sell"
       },
       "bb": {
@@ -9539,8 +9539,8 @@
       "previousClose": 166.52999877929688,
       "change": -0.77,
       "changePercent": -0.46,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:05.480Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:28.906Z",
       "rsi": {
         "value": 54.41,
         "signal": "Neutral"
@@ -9560,7 +9560,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 146.26,
+        "value": 146.35,
         "signal": "Buy"
       },
       "bb": {
@@ -9607,8 +9607,8 @@
       "previousClose": 1205.6500244140625,
       "change": 29.35,
       "changePercent": 2.43,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:05.821Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:29.268Z",
       "rsi": {
         "value": 70.26,
         "signal": "Overbought"
@@ -9628,7 +9628,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 957.28,
+        "value": 957.23,
         "signal": "Buy"
       },
       "bb": {
@@ -9675,8 +9675,8 @@
       "previousClose": 2420,
       "change": 48.4,
       "changePercent": 2,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:06.227Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:29.632Z",
       "rsi": {
         "value": 52.28,
         "signal": "Neutral"
@@ -9696,7 +9696,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2427.55,
+        "value": 2430.28,
         "signal": "Buy"
       },
       "bb": {
@@ -9743,8 +9743,8 @@
       "previousClose": 2550.5,
       "change": -7.2,
       "changePercent": -0.28,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:06.559Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:30.019Z",
       "rsi": {
         "value": 40.66,
         "signal": "Neutral"
@@ -9764,7 +9764,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 3039.79,
+        "value": 3045.51,
         "signal": "Sell"
       },
       "bb": {
@@ -9811,8 +9811,8 @@
       "previousClose": 1050,
       "change": -14.5,
       "changePercent": -1.38,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:06.894Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:30.378Z",
       "rsi": {
         "value": 47.73,
         "signal": "Neutral"
@@ -9832,7 +9832,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1053.28,
+        "value": 1051.77,
         "signal": "Sell"
       },
       "bb": {
@@ -9879,8 +9879,8 @@
       "previousClose": 303.20001220703125,
       "change": -4.55,
       "changePercent": -1.5,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:07.268Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:30.810Z",
       "rsi": {
         "value": 35.87,
         "signal": "Neutral"
@@ -9900,7 +9900,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 345.69,
+        "value": 345.94,
         "signal": "Sell"
       },
       "bb": {
@@ -9947,8 +9947,8 @@
       "previousClose": 1177.699951171875,
       "change": 9.8,
       "changePercent": 0.83,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:07.608Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:31.168Z",
       "rsi": {
         "value": 48.22,
         "signal": "Neutral"
@@ -9968,7 +9968,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1194.37,
+        "value": 1193.15,
         "signal": "Sell"
       },
       "bb": {
@@ -10015,8 +10015,8 @@
       "previousClose": 10077,
       "change": 77,
       "changePercent": 0.76,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:07.954Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:31.536Z",
       "rsi": {
         "value": 70,
         "signal": "Neutral"
@@ -10036,7 +10036,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 7734.55,
+        "value": 7728.81,
         "signal": "Buy"
       },
       "bb": {
@@ -10083,8 +10083,8 @@
       "previousClose": 79.5999984741211,
       "change": -1.95,
       "changePercent": -2.45,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:08.301Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:31.893Z",
       "rsi": {
         "value": 50.42,
         "signal": "Neutral"
@@ -10104,7 +10104,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 90.43,
+        "value": 90.52,
         "signal": "Sell"
       },
       "bb": {
@@ -10151,8 +10151,8 @@
       "previousClose": 1325,
       "change": -19.1,
       "changePercent": -1.44,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:08.672Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:32.270Z",
       "rsi": {
         "value": 55.38,
         "signal": "Neutral"
@@ -10172,7 +10172,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1344.82,
+        "value": 1344.31,
         "signal": "Sell"
       },
       "bb": {
@@ -10219,8 +10219,8 @@
       "previousClose": 76.61000061035156,
       "change": -1.25,
       "changePercent": -1.63,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:09.080Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:32.625Z",
       "rsi": {
         "value": 47.91,
         "signal": "Neutral"
@@ -10240,7 +10240,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 76.69,
+        "value": 76.72,
         "signal": "Sell"
       },
       "bb": {
@@ -10287,8 +10287,8 @@
       "previousClose": 68.9000015258789,
       "change": -1.5,
       "changePercent": -2.18,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:09.420Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:32.985Z",
       "rsi": {
         "value": 37.16,
         "signal": "Neutral"
@@ -10308,7 +10308,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 78.98,
+        "value": 79,
         "signal": "Sell"
       },
       "bb": {
@@ -10355,8 +10355,8 @@
       "previousClose": 321.5,
       "change": -6.05,
       "changePercent": -1.88,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:09.825Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:33.342Z",
       "rsi": {
         "value": 46.04,
         "signal": "Neutral"
@@ -10376,7 +10376,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 338.82,
+        "value": 338.84,
         "signal": "Sell"
       },
       "bb": {
@@ -10423,8 +10423,8 @@
       "previousClose": 364,
       "change": -7,
       "changePercent": -1.92,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:10.178Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:33.685Z",
       "rsi": {
         "value": 54.74,
         "signal": "Neutral"
@@ -10444,7 +10444,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 311.78,
+        "value": 311.72,
         "signal": "Buy"
       },
       "bb": {
@@ -10491,8 +10491,8 @@
       "previousClose": 1843,
       "change": 17,
       "changePercent": 0.92,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:10.528Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:34.051Z",
       "rsi": {
         "value": 65.32,
         "signal": "Neutral"
@@ -10512,7 +10512,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1722.12,
+        "value": 1724.04,
         "signal": "Buy"
       },
       "bb": {
@@ -10559,8 +10559,8 @@
       "previousClose": 9766,
       "change": -91,
       "changePercent": -0.93,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:10.875Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:34.483Z",
       "rsi": {
         "value": 38.16,
         "signal": "Neutral"
@@ -10580,7 +10580,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 9934.24,
+        "value": 9928.9,
         "signal": "Sell"
       },
       "bb": {
@@ -10627,8 +10627,8 @@
       "previousClose": 432,
       "change": -9.5,
       "changePercent": -2.2,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:11.218Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:34.836Z",
       "rsi": {
         "value": 33.89,
         "signal": "Neutral"
@@ -10648,7 +10648,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 454,
+        "value": 454.04,
         "signal": "Sell"
       },
       "bb": {
@@ -10695,8 +10695,8 @@
       "previousClose": 223.4600067138672,
       "change": -0.61,
       "changePercent": -0.27,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:11.636Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:35.202Z",
       "rsi": {
         "value": 42.69,
         "signal": "Neutral"
@@ -10716,7 +10716,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 243.36,
+        "value": 243.32,
         "signal": "Sell"
       },
       "bb": {
@@ -10763,8 +10763,8 @@
       "previousClose": 31020,
       "change": -920,
       "changePercent": -2.97,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:11.978Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:35.556Z",
       "rsi": {
         "value": 27.24,
         "signal": "Oversold"
@@ -10784,7 +10784,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 36487.17,
+        "value": 36459.13,
         "signal": "Sell"
       },
       "bb": {
@@ -10831,8 +10831,8 @@
       "previousClose": 404.20001220703125,
       "change": 2.8,
       "changePercent": 0.69,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:12.332Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:35.923Z",
       "rsi": {
         "value": 58.53,
         "signal": "Neutral"
@@ -10852,7 +10852,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 418.26,
+        "value": 418.23,
         "signal": "Sell"
       },
       "bb": {
@@ -10899,8 +10899,8 @@
       "previousClose": 1740,
       "change": -9.4,
       "changePercent": -0.54,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:12.729Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:36.273Z",
       "rsi": {
         "value": 46.96,
         "signal": "Neutral"
@@ -10920,7 +10920,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1465.2,
+        "value": 1463.56,
         "signal": "Buy"
       },
       "bb": {
@@ -10967,8 +10967,8 @@
       "previousClose": 6124,
       "change": 158.5,
       "changePercent": 2.59,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:13.066Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:36.671Z",
       "rsi": {
         "value": 67.87,
         "signal": "Neutral"
@@ -10988,7 +10988,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 5581.38,
+        "value": 5581.04,
         "signal": "Buy"
       },
       "bb": {
@@ -11035,8 +11035,8 @@
       "previousClose": 329.1499938964844,
       "change": -3.1,
       "changePercent": -0.94,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:13.413Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:37.096Z",
       "rsi": {
         "value": 62.28,
         "signal": "Neutral"
@@ -11056,7 +11056,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 287.81,
+        "value": 287.87,
         "signal": "Buy"
       },
       "bb": {
@@ -11103,8 +11103,8 @@
       "previousClose": 332.8999938964844,
       "change": -8.65,
       "changePercent": -2.6,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:13.754Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:37.449Z",
       "rsi": {
         "value": 45.11,
         "signal": "Neutral"
@@ -11124,7 +11124,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 371.88,
+        "value": 371.78,
         "signal": "Sell"
       },
       "bb": {
@@ -11171,8 +11171,8 @@
       "previousClose": 588.7000122070312,
       "change": -1.9,
       "changePercent": -0.32,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:14.088Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:37.802Z",
       "rsi": {
         "value": 64.35,
         "signal": "Neutral"
@@ -11192,7 +11192,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 549.35,
+        "value": 549.05,
         "signal": "Buy"
       },
       "bb": {
@@ -11239,8 +11239,8 @@
       "previousClose": 2285.300048828125,
       "change": -9.1,
       "changePercent": -0.4,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:14.503Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:38.174Z",
       "rsi": {
         "value": 69.35,
         "signal": "Neutral"
@@ -11260,7 +11260,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1896.04,
+        "value": 1900.68,
         "signal": "Buy"
       },
       "bb": {
@@ -11307,8 +11307,8 @@
       "previousClose": 1620,
       "change": -25.8,
       "changePercent": -1.59,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:14.869Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:38.555Z",
       "rsi": {
         "value": 59.33,
         "signal": "Neutral"
@@ -11328,7 +11328,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1522.46,
+        "value": 1522.77,
         "signal": "Buy"
       },
       "bb": {
@@ -11375,8 +11375,8 @@
       "previousClose": 1597.4000244140625,
       "change": -26.4,
       "changePercent": -1.65,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:15.271Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:38.900Z",
       "rsi": {
         "value": 22.14,
         "signal": "Oversold"
@@ -11396,7 +11396,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2563.23,
+        "value": 2565.23,
         "signal": "Sell"
       },
       "bb": {
@@ -11443,8 +11443,8 @@
       "previousClose": 155.3300018310547,
       "change": -5.58,
       "changePercent": -3.59,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:15.618Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:39.265Z",
       "rsi": {
         "value": 73.27,
         "signal": "Overbought"
@@ -11464,7 +11464,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 118.38,
+        "value": 118.5,
         "signal": "Buy"
       },
       "bb": {
@@ -11511,8 +11511,8 @@
       "previousClose": 1191.300048828125,
       "change": -11.1,
       "changePercent": -0.93,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:15.955Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:39.630Z",
       "rsi": {
         "value": 61.23,
         "signal": "Neutral"
@@ -11532,7 +11532,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1053.42,
+        "value": 1054.22,
         "signal": "Buy"
       },
       "bb": {
@@ -11579,8 +11579,8 @@
       "previousClose": 1022.7999877929688,
       "change": 66.3,
       "changePercent": 6.48,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:16.289Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:39.989Z",
       "rsi": {
         "value": 53.01,
         "signal": "Neutral"
@@ -11600,7 +11600,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1468.34,
+        "value": 1467.01,
         "signal": "Sell"
       },
       "bb": {
@@ -11647,8 +11647,8 @@
       "previousClose": 7570,
       "change": -140,
       "changePercent": -1.85,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:16.630Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:40.441Z",
       "rsi": {
         "value": 38.33,
         "signal": "Neutral"
@@ -11668,7 +11668,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 8313.79,
+        "value": 8314.82,
         "signal": "Sell"
       },
       "bb": {
@@ -11715,8 +11715,8 @@
       "previousClose": 269,
       "change": -4.15,
       "changePercent": -1.54,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:16.969Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:40.808Z",
       "rsi": {
         "value": 55.51,
         "signal": "Neutral"
@@ -11736,7 +11736,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 273.5,
+        "value": 273.3,
         "signal": "Sell"
       },
       "bb": {
@@ -11783,8 +11783,8 @@
       "previousClose": 30150,
       "change": 90,
       "changePercent": 0.3,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:17.302Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:41.270Z",
       "rsi": {
         "value": 53.51,
         "signal": "Neutral"
@@ -11804,7 +11804,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 29473.66,
+        "value": 29490.74,
         "signal": "Buy"
       },
       "bb": {
@@ -11851,8 +11851,8 @@
       "previousClose": 834.5,
       "change": -24.65,
       "changePercent": -2.95,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:17.651Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:41.701Z",
       "rsi": {
         "value": 33.32,
         "signal": "Neutral"
@@ -11872,7 +11872,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 943.2,
+        "value": 941.33,
         "signal": "Sell"
       },
       "bb": {
@@ -11919,8 +11919,8 @@
       "previousClose": 1680,
       "change": 7,
       "changePercent": 0.42,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:18.058Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:42.054Z",
       "rsi": {
         "value": 64.1,
         "signal": "Neutral"
@@ -11940,7 +11940,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1526.92,
+        "value": 1529.02,
         "signal": "Buy"
       },
       "bb": {
@@ -11987,8 +11987,8 @@
       "previousClose": 4665,
       "change": -28.5,
       "changePercent": -0.61,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:18.412Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:42.413Z",
       "rsi": {
         "value": 58.53,
         "signal": "Neutral"
@@ -12008,7 +12008,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3978.75,
+        "value": 3981.2,
         "signal": "Buy"
       },
       "bb": {
@@ -12055,8 +12055,8 @@
       "previousClose": 398.29998779296875,
       "change": -4.8,
       "changePercent": -1.21,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:18.745Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:42.771Z",
       "rsi": {
         "value": 57.74,
         "signal": "Neutral"
@@ -12076,7 +12076,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 362.38,
+        "value": 362.37,
         "signal": "Buy"
       },
       "bb": {
@@ -12123,8 +12123,8 @@
       "previousClose": 298.1000061035156,
       "change": -5.15,
       "changePercent": -1.73,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:19.086Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:43.143Z",
       "rsi": {
         "value": 45.38,
         "signal": "Neutral"
@@ -12144,7 +12144,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 329.98,
+        "value": 329.63,
         "signal": "Sell"
       },
       "bb": {
@@ -12191,8 +12191,8 @@
       "previousClose": 1377.5,
       "change": -26.5,
       "changePercent": -1.92,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:19.433Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:43.505Z",
       "rsi": {
         "value": 64.89,
         "signal": "Neutral"
@@ -12212,7 +12212,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1326.13,
+        "value": 1326.46,
         "signal": "Buy"
       },
       "bb": {
@@ -12259,8 +12259,8 @@
       "previousClose": 191,
       "change": -5.9,
       "changePercent": -3.09,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:19.782Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:43.855Z",
       "rsi": {
         "value": 42.31,
         "signal": "Neutral"
@@ -12280,7 +12280,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 238.11,
+        "value": 237.95,
         "signal": "Sell"
       },
       "bb": {
@@ -12327,8 +12327,8 @@
       "previousClose": 45.25,
       "change": 0.84,
       "changePercent": 1.86,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:20.111Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:44.209Z",
       "rsi": {
         "value": 59.77,
         "signal": "Neutral"
@@ -12348,7 +12348,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 44.22,
+        "value": 44.27,
         "signal": "Buy"
       },
       "bb": {
@@ -12395,8 +12395,8 @@
       "previousClose": 164.11000061035156,
       "change": -2.11,
       "changePercent": -1.29,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:20.456Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:44.581Z",
       "rsi": {
         "value": 39.85,
         "signal": "Neutral"
@@ -12416,7 +12416,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 168.7,
+        "value": 168.72,
         "signal": "Sell"
       },
       "bb": {
@@ -12463,8 +12463,8 @@
       "previousClose": 579.25,
       "change": -4.1,
       "changePercent": -0.71,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:20.788Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:44.936Z",
       "rsi": {
         "value": 51.62,
         "signal": "Neutral"
@@ -12484,7 +12484,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 650.45,
+        "value": 650.77,
         "signal": "Sell"
       },
       "bb": {
@@ -12531,8 +12531,8 @@
       "previousClose": 1826.5,
       "change": -21.6,
       "changePercent": -1.18,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:21.125Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:45.290Z",
       "rsi": {
         "value": 59.2,
         "signal": "Neutral"
@@ -12552,7 +12552,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1816.41,
+        "value": 1817.8,
         "signal": "Sell"
       },
       "bb": {
@@ -12599,8 +12599,8 @@
       "previousClose": 1165.0999755859375,
       "change": -32.45,
       "changePercent": -2.79,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:21.474Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:45.664Z",
       "rsi": {
         "value": 70.28,
         "signal": "Overbought"
@@ -12620,7 +12620,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1020.33,
+        "value": 1021.44,
         "signal": "Buy"
       },
       "bb": {
@@ -12667,8 +12667,8 @@
       "previousClose": 25475,
       "change": -325,
       "changePercent": -1.28,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:21.892Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:46.028Z",
       "rsi": {
         "value": 63.62,
         "signal": "Neutral"
@@ -12688,7 +12688,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 24615.1,
+        "value": 24612.11,
         "signal": "Buy"
       },
       "bb": {
@@ -12735,8 +12735,8 @@
       "previousClose": 972,
       "change": 23.9,
       "changePercent": 2.46,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:22.249Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:46.394Z",
       "rsi": {
         "value": 60.54,
         "signal": "Neutral"
@@ -12756,7 +12756,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 975.67,
+        "value": 976.53,
         "signal": "Buy"
       },
       "bb": {
@@ -12803,8 +12803,8 @@
       "previousClose": 3582.60009765625,
       "change": -4.5,
       "changePercent": -0.13,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:22.660Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:46.784Z",
       "rsi": {
         "value": 50.37,
         "signal": "Neutral"
@@ -12824,7 +12824,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 3583.48,
+        "value": 3584.96,
         "signal": "Sell"
       },
       "bb": {
@@ -12871,8 +12871,8 @@
       "previousClose": 18710,
       "change": -532,
       "changePercent": -2.84,
-      "candles": 246,
-      "asOf": "2026-11-24T20:44:23.010Z",
+      "candles": 245,
+      "asOf": "2026-11-25T20:00:47.144Z",
       "rsi": {
         "value": 39.27,
         "signal": "Neutral"
@@ -12892,7 +12892,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 17721.56,
+        "value": 17712.93,
         "signal": "Buy"
       },
       "bb": {
@@ -12939,8 +12939,8 @@
       "previousClose": 892.5,
       "change": -6.5,
       "changePercent": -0.73,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:23.341Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:47.495Z",
       "rsi": {
         "value": 53.85,
         "signal": "Neutral"
@@ -12960,7 +12960,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 712.31,
+        "value": 711.93,
         "signal": "Buy"
       },
       "bb": {
@@ -13007,8 +13007,8 @@
       "previousClose": 2514.800048828125,
       "change": 0,
       "changePercent": 0,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:23.678Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:47.851Z",
       "rsi": {
         "value": 58.5,
         "signal": "Neutral"
@@ -13028,7 +13028,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2603.74,
+        "value": 2602.57,
         "signal": "Sell"
       },
       "bb": {
@@ -13075,8 +13075,8 @@
       "previousClose": 1884.9000244140625,
       "change": -24.9,
       "changePercent": -1.32,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:24.036Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:48.211Z",
       "rsi": {
         "value": 55.42,
         "signal": "Neutral"
@@ -13096,7 +13096,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1829.27,
+        "value": 1828.93,
         "signal": "Buy"
       },
       "bb": {
@@ -13143,8 +13143,8 @@
       "previousClose": 3206,
       "change": -50,
       "changePercent": -1.56,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:24.388Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:48.573Z",
       "rsi": {
         "value": 39.94,
         "signal": "Neutral"
@@ -13164,7 +13164,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 3470.57,
+        "value": 3470.13,
         "signal": "Sell"
       },
       "bb": {
@@ -13211,8 +13211,8 @@
       "previousClose": 36.959999084472656,
       "change": -1.1,
       "changePercent": -2.98,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:24.730Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:48.912Z",
       "rsi": {
         "value": 38.26,
         "signal": "Neutral"
@@ -13232,7 +13232,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 46.17,
+        "value": 46.13,
         "signal": "Sell"
       },
       "bb": {
@@ -13279,8 +13279,8 @@
       "previousClose": 178.1999969482422,
       "change": -1.23,
       "changePercent": -0.69,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:25.069Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:49.258Z",
       "rsi": {
         "value": 33.5,
         "signal": "Neutral"
@@ -13300,7 +13300,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 268.23,
+        "value": 267.37,
         "signal": "Sell"
       },
       "bb": {
@@ -13347,8 +13347,8 @@
       "previousClose": 1515.5999755859375,
       "change": -24.5,
       "changePercent": -1.62,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:25.422Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:49.615Z",
       "rsi": {
         "value": 45.92,
         "signal": "Neutral"
@@ -13368,7 +13368,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 1311.47,
+        "value": 1312.73,
         "signal": "Buy"
       },
       "bb": {
@@ -13415,8 +13415,8 @@
       "previousClose": 1155.9000244140625,
       "change": -22.9,
       "changePercent": -1.98,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:25.776Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:49.982Z",
       "rsi": {
         "value": 67.99,
         "signal": "Neutral"
@@ -13436,7 +13436,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1081.57,
+        "value": 1080.86,
         "signal": "Buy"
       },
       "bb": {
@@ -13483,8 +13483,8 @@
       "previousClose": 3850,
       "change": -27.6,
       "changePercent": -0.72,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:26.127Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:50.353Z",
       "rsi": {
         "value": 57.02,
         "signal": "Neutral"
@@ -13504,7 +13504,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3990.26,
+        "value": 3984.54,
         "signal": "Sell"
       },
       "bb": {
@@ -13551,8 +13551,8 @@
       "previousClose": 339.70001220703125,
       "change": -11.7,
       "changePercent": -3.44,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:26.474Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:50.740Z",
       "rsi": {
         "value": 33.11,
         "signal": "Neutral"
@@ -13572,7 +13572,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 372.93,
+        "value": 372.71,
         "signal": "Sell"
       },
       "bb": {
@@ -13619,8 +13619,8 @@
       "previousClose": 178,
       "change": -15,
       "changePercent": -8.43,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:26.820Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:51.107Z",
       "rsi": {
         "value": 32,
         "signal": "Neutral"
@@ -13640,7 +13640,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 185.39,
+        "value": 185.48,
         "signal": "Sell"
       },
       "bb": {
@@ -13687,8 +13687,8 @@
       "previousClose": 2376.199951171875,
       "change": 83.8,
       "changePercent": 3.53,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:27.172Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:51.485Z",
       "rsi": {
         "value": 57.15,
         "signal": "Neutral"
@@ -13708,7 +13708,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 2446.61,
+        "value": 2444.73,
         "signal": "Buy"
       },
       "bb": {
@@ -13755,8 +13755,8 @@
       "previousClose": 1746.199951171875,
       "change": 31.3,
       "changePercent": 1.79,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:27.523Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:51.879Z",
       "rsi": {
         "value": 56.59,
         "signal": "Neutral"
@@ -13823,8 +13823,8 @@
       "previousClose": 2228.300048828125,
       "change": -18.3,
       "changePercent": -0.82,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:27.856Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:52.228Z",
       "rsi": {
         "value": 46.11,
         "signal": "Neutral"
@@ -13844,7 +13844,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2624.56,
+        "value": 2622.03,
         "signal": "Sell"
       },
       "bb": {
@@ -13891,8 +13891,8 @@
       "previousClose": 4620,
       "change": 60,
       "changePercent": 1.3,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:28.209Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:52.581Z",
       "rsi": {
         "value": 49.19,
         "signal": "Neutral"
@@ -13912,7 +13912,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 4516.27,
+        "value": 4514.63,
         "signal": "Buy"
       },
       "bb": {
@@ -13959,8 +13959,8 @@
       "previousClose": 266.3500061035156,
       "change": -7.35,
       "changePercent": -2.76,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:28.565Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:52.973Z",
       "rsi": {
         "value": 39.17,
         "signal": "Neutral"
@@ -13980,7 +13980,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 320.81,
+        "value": 320.31,
         "signal": "Sell"
       },
       "bb": {
@@ -14027,8 +14027,8 @@
       "previousClose": 4689.5,
       "change": 74.2,
       "changePercent": 1.58,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:28.906Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:53.339Z",
       "rsi": {
         "value": 56.73,
         "signal": "Neutral"
@@ -14048,7 +14048,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 4552.64,
+        "value": 4554.93,
         "signal": "Buy"
       },
       "bb": {
@@ -14095,8 +14095,8 @@
       "previousClose": 3256.10009765625,
       "change": -48.1,
       "changePercent": -1.48,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:29.269Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:53.785Z",
       "rsi": {
         "value": 63.77,
         "signal": "Neutral"
@@ -14116,7 +14116,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3038.93,
+        "value": 3033.2,
         "signal": "Buy"
       },
       "bb": {
@@ -14163,8 +14163,8 @@
       "previousClose": 4590,
       "change": -61.8,
       "changePercent": -1.35,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:29.617Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:54.146Z",
       "rsi": {
         "value": 61.57,
         "signal": "Neutral"
@@ -14184,7 +14184,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 3935.22,
+        "value": 3935.76,
         "signal": "Buy"
       },
       "bb": {
@@ -14231,8 +14231,8 @@
       "previousClose": 59.7400016784668,
       "change": 0.76,
       "changePercent": 1.27,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:29.949Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:54.541Z",
       "rsi": {
         "value": 50.73,
         "signal": "Neutral"
@@ -14252,7 +14252,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 61,
+        "value": 61.01,
         "signal": "Sell"
       },
       "bb": {
@@ -14299,8 +14299,8 @@
       "previousClose": 12939,
       "change": -289,
       "changePercent": -2.23,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:30.301Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:54.913Z",
       "rsi": {
         "value": 66.67,
         "signal": "Neutral"
@@ -14320,7 +14320,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 11555.23,
+        "value": 11554.89,
         "signal": "Buy"
       },
       "bb": {
@@ -14367,8 +14367,8 @@
       "previousClose": 218.85000610351562,
       "change": -10.65,
       "changePercent": -4.87,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:30.652Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:55.283Z",
       "rsi": {
         "value": 64.67,
         "signal": "Neutral"
@@ -14388,7 +14388,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 176.85,
+        "value": 177.01,
         "signal": "Buy"
       },
       "bb": {
@@ -14435,8 +14435,8 @@
       "previousClose": 1466.4000244140625,
       "change": 11.6,
       "changePercent": 0.79,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:30.997Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:55.644Z",
       "rsi": {
         "value": 64.99,
         "signal": "Neutral"
@@ -14456,7 +14456,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1391.98,
+        "value": 1391.91,
         "signal": "Buy"
       },
       "bb": {
@@ -14503,8 +14503,8 @@
       "previousClose": 1380,
       "change": -23.1,
       "changePercent": -1.67,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:31.341Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:56.015Z",
       "rsi": {
         "value": 64.79,
         "signal": "Neutral"
@@ -14524,7 +14524,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1192.74,
+        "value": 1193.24,
         "signal": "Buy"
       },
       "bb": {
@@ -14571,8 +14571,8 @@
       "previousClose": 571.9500122070312,
       "change": -14.25,
       "changePercent": -2.49,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:31.751Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:56.449Z",
       "rsi": {
         "value": 56.07,
         "signal": "Neutral"
@@ -14592,7 +14592,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 601.09,
+        "value": 601.69,
         "signal": "Sell"
       },
       "bb": {
@@ -14639,8 +14639,8 @@
       "previousClose": 427.5,
       "change": -0.35,
       "changePercent": -0.08,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:32.084Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:56.806Z",
       "rsi": {
         "value": 51.45,
         "signal": "Neutral"
@@ -14660,7 +14660,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 447.42,
+        "value": 447.67,
         "signal": "Sell"
       },
       "bb": {
@@ -14707,8 +14707,8 @@
       "previousClose": 238.0399932861328,
       "change": -2.51,
       "changePercent": -1.05,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:32.503Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:57.178Z",
       "rsi": {
         "value": 36.88,
         "signal": "Neutral"
@@ -14728,7 +14728,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 352.29,
+        "value": 353.1,
         "signal": "Sell"
       },
       "bb": {
@@ -14775,8 +14775,8 @@
       "previousClose": 91.9800033569336,
       "change": 2.52,
       "changePercent": 2.74,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:32.829Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:57.530Z",
       "rsi": {
         "value": 52.04,
         "signal": "Neutral"
@@ -14796,7 +14796,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 109.23,
+        "value": 109.26,
         "signal": "Sell"
       },
       "bb": {
@@ -14843,8 +14843,8 @@
       "previousClose": 1235,
       "change": -16.5,
       "changePercent": -1.34,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:33.245Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:57.901Z",
       "rsi": {
         "value": 68.47,
         "signal": "Neutral"
@@ -14864,7 +14864,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1230.47,
+        "value": 1230.62,
         "signal": "Sell"
       },
       "bb": {
@@ -14911,8 +14911,8 @@
       "previousClose": 2461,
       "change": -71,
       "changePercent": -2.89,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:33.645Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:58.250Z",
       "rsi": {
         "value": 46.4,
         "signal": "Neutral"
@@ -14932,7 +14932,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 2737.01,
+        "value": 2737.29,
         "signal": "Sell"
       },
       "bb": {
@@ -14979,8 +14979,8 @@
       "previousClose": 185.6999969482422,
       "change": 1.59,
       "changePercent": 0.86,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:34.002Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:58.617Z",
       "rsi": {
         "value": 49.82,
         "signal": "Neutral"
@@ -15000,7 +15000,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 193.2,
+        "value": 193.06,
         "signal": "Sell"
       },
       "bb": {
@@ -15047,8 +15047,8 @@
       "previousClose": 17.90999984741211,
       "change": -0.18,
       "changePercent": -1.01,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:34.339Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:58.972Z",
       "rsi": {
         "value": 50.07,
         "signal": "Neutral"
@@ -15068,7 +15068,7 @@
         "signal": "Sell"
       },
       "ema200": {
-        "value": 20.91,
+        "value": 20.95,
         "signal": "Sell"
       },
       "bb": {
@@ -15115,8 +15115,8 @@
       "previousClose": 1200,
       "change": -0.5,
       "changePercent": -0.04,
-      "candles": 247,
-      "asOf": "2026-11-24T20:44:34.690Z",
+      "candles": 246,
+      "asOf": "2026-11-25T20:00:59.341Z",
       "rsi": {
         "value": 54.37,
         "signal": "Neutral"
@@ -15136,7 +15136,7 @@
         "signal": "Buy"
       },
       "ema200": {
-        "value": 1084.64,
+        "value": 1084.8,
         "signal": "Buy"
       },
       "bb": {
